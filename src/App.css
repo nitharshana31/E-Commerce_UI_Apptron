@@ -1,0 +1,25 @@
+/* Gardrobe visual styles */
+.announcement { background:#151217; animation:slideDown .65s ease both; }
+.hero-bg { background:#e4e4e7; }
+.service-section { background:#151217; }
+.nav-link { position:relative; }
+.nav-link::after { content:""; position:absolute; left:0; bottom:-5px; height:2px; width:0; background:#ef4444; transition:width .3s ease; }
+.nav-link:hover::after,.nav-link.active::after { width:100%; }
+.accent,.arrival-add { background:#ef4444; color:#fff; transition:transform .2s ease,background-color .2s ease,box-shadow .2s ease; }
+.accent:hover,.arrival-add:hover { background:#dc2626; transform:translateY(-2px); box-shadow:0 7px 18px rgba(239,68,68,.2); }
+.category-btn.active { background:#ef4444; color:#fff; border-color:#ef4444; }
+.arrival-card { min-width:0; transition:transform .3s ease,box-shadow .3s ease; }
+.arrival-card:hover { transform:translateY(-5px); box-shadow:0 10px 25px rgba(0,0,0,.08); }
+.arrival-image-wrap { position:relative; display:flex; height:260px; align-items:center; justify-content:center; overflow:hidden; background:#f8f6f8; }
+.arrival-image { width:100%; height:100%; object-fit:contain; padding:18px; transition:transform .35s ease; }
+.arrival-card:hover .arrival-image { transform:scale(1.05); }
+.arrival-sale { position:absolute; z-index:2; top:12px; left:12px; background:#ef4444; color:#fff; padding:5px 8px; font-size:10px; font-weight:700; }
+.arrival-stars { color:#f59e0b; letter-spacing:1px; font-size:14px; }
+.arrival-add { padding:10px 16px; font-size:12px; }
+.wishlist-btn { transition:transform .2s ease,color .2s ease; }
+.wishlist-btn:hover { transform:scale(1.12); }
+.gallery-image { transition:transform .5s ease; }
+.gallery-image:hover { transform:scale(1.05); }
+@keyframes slideDown { from {opacity:0;transform:translateY(-14px)} to {opacity:1;transform:translateY(0)} }
+@media(max-width:640px) { .arrival-image-wrap { height:210px; } }
+@media(prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; animation-iteration-count:1!important; transition-duration:.01ms!important; } }
